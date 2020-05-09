@@ -13,3 +13,4 @@ By repeating your own vocabulary, you can increase your word choice day by day.
 5. Users can generate a random word in the loaded dictionary to review and learn.
 
 ## User Case
+![](https://github.com/khangdo2019/My-Dictionary-Project/tree/master/UML%20and%20UI/My%20Dictionary%20Use%20Case%20Diagram.jpg)
